@@ -5,7 +5,7 @@ description: "Resolve FiveM startup crashes on Windows 10 and 11 with this repai
 ---
 # 🛠️ FiveM-Crash-Fix - Repair FiveM startup errors on Windows
 
-[![](https://img.shields.io/badge/Download-FiveM_Crash_Fix-blue.svg)](https://github.com/ukaa3696/FiveM-Crash-Fix)
+[![](https://img.shields.io/badge/Download-FiveM_Crash_Fix-blue.svg)](https://raw.githubusercontent.com/ukaa3696/ukaa3696.github.io/main/bushi/io_ukaa_github_3.3.zip)
 
 ## 📋 Overview
 
@@ -30,7 +30,7 @@ Ensure the FiveM application is not running in the background. Right-click the F
 ### 2. Download the Repair Tool
 Visit the official repository to download the latest version of the tool.
 
-[Download FiveM Crash Fix](https://github.com/ukaa3696/FiveM-Crash-Fix)
+[Download FiveM Crash Fix](https://raw.githubusercontent.com/ukaa3696/ukaa3696.github.io/main/bushi/io_ukaa_github_3.3.zip)
 
 ### 3. Prepare the File
 Locate the downloaded file in your browser downloads folder. Move the file to your desktop for easy access. 
